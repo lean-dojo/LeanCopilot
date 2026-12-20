@@ -1,5 +1,5 @@
 import Lean
-import Batteries.Data.HashMap
+import Std.Data.HashMap
 import LeanCopilot.Models.Native
 import LeanCopilot.Models.External
 import LeanCopilot.Models.Generic
@@ -7,8 +7,6 @@ import LeanCopilot.Models.Builtin
 import LeanCopilot.Models.FFI
 
 set_option autoImplicit false
-
-open Batteries
 
 namespace LeanCopilot
 
