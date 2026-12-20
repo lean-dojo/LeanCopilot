@@ -597,8 +597,8 @@ extern_lib libleanffi pkg := do
     buildStaticLib (pkg.sharedLibDir / name) #[ct2O, stubO]
 
 
-require batteries from git "https://github.com/leanprover-community/batteries.git" @ "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
-require aesop from git "https://github.com/leanprover-community/aesop" @ "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+require batteries from git "https://github.com/leanprover-community/batteries.git" @ "18769424d1fbdc9c879be31a1c59d2f3aa5622b1"
+require aesop from git "https://github.com/leanprover-community/aesop" @ "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2"
 
 meta if get_config? env = some "dev" then -- dev is so not everyone has to build it
 require «doc-gen4» from git "https://github.com/leanprover/doc-gen4" @ "main"
